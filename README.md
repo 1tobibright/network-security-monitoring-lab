@@ -44,4 +44,4 @@ This repository contains a project case study. Original lab configuration, topol
 
 ---
 
-[View my professional portfolio](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/#work) · [GitHub profile](https://github.com/1tobibright)
+[View my professional portfolio](https://tobibright.pages.dev/#work) · [GitHub profile](https://github.com/1tobibright)
