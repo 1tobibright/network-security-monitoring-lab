@@ -3,6 +3,8 @@
 **Oluwatobi “Tobi” Bright-Awonuga**  
 Independent project · June–August 2026
 
+**Evidence:** Independent lab case study with a conceptual workflow. Original topology, configurations, rules, and alert records are not included.
+
 ## Overview
 
 I designed and configured a network security lab using Cisco routers, pfSense firewalls, SIEM technology and IDS/IPS solutions to monitor traffic across multiple subnets. The project explored defense-in-depth through simulated security events, detection and remediation.
