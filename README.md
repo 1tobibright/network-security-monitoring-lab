@@ -32,6 +32,16 @@ flowchart LR
 
 - [pfSense firewall documentation](https://docs.netgate.com/pfsense/en/latest/firewall/index.html)
 
+## Implementation focus
+
+- Monitored TCP/IP traffic across multiple lab subnets and investigated alerts using SIEM log analysis.
+- Tested and refined IDS/IPS detection rules for simulated common attack patterns, including port scanning and brute-force attempts.
+- Reviewed lab vulnerabilities and configurations, verified remediation, and documented a defense-in-depth playbook.
+
 ## Repository scope
 
 This repository contains a project case study. Original lab configuration, topology, detection rules, packet captures and alert records are not included.
+
+---
+
+[View my professional portfolio](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/#work) · [GitHub profile](https://github.com/1tobibright)
